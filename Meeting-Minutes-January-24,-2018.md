@@ -1,12 +1,12 @@
 Present: Jacqueline Forest, Dave Kotowicz, Jonah Cowan, Shu-Jun Pierre Lin, Darcy Frank, Carine Tuekam Kunche
 
 Adjudication Process:
--Adjudicator deleted afterwards
--only one adjudicator has access to it for time frame of evaluation
--Award coordinator creates all adjudication accounts
--Coord has to be able to create profile for adjudicator and assign awards to them
--Adjudicator will be assigned to multiple awards
-	-multiple categories of awards
+* -Adjudicator deleted afterwards
+* -only one adjudicator has access to it for time frame of evaluation
+* -Award coordinator creates all adjudication accounts
+* -Coord has to be able to create profile for adjudicator and assign awards to them
+* -Adjudicator will be assigned to multiple awards
+	* -multiple categories of awards
 
 Awards come up automatically for students based on eligibility
 ~35 awards for each student
