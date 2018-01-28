@@ -1,70 +1,85 @@
-Does adjudication committee have access to all applications?
+Present: Jacqueline Forest, Dave Kotowicz, Jonah Cowan, Shu-Jun Pierre Lin, Darcy Frank, Carine Tuekam Kunche
 
-Can committee members see what another committee member has responded?
-A: No
+Adjudication Process:
+-Adjudicator deleted afterwards
+-only one adjudicator has access to it for time frame of evaluation
+-Award coordinator creates all adjudication accounts
+-Coord has to be able to create profile for adjudicator and assign awards to them
+-Adjudicator will be assigned to multiple awards
+	-multiple categories of awards
 
-Can the Coordinator see all the comments from the adjudication committee?
+Awards come up automatically for students based on eligibility
+~35 awards for each student
+When you log in, enter name, ID and program, 
+Student has to be able to select 2 programs if they are prospective student
+	-1 program if they are current student
 
-Where are we linking from? 
+How to check if sign up is actually a student?
+-done manually
+-student as to be able to edit their own year of study and update it (they are responsible)
 
-How is a recipient selected? Does it have to be a unanimous vote by the adjudication committee?
+Any other requirements for awards?
+-based on program, don’t base on GPA, they want full academic year for GPA requirements and students generally don’t know
+-They can apply for any awards as long as it fits their program and year of study
 
-How are we going to verify that a student creating a profile is actually a student? (Anyone can have access to your name, student ID, program and year.
+Documents:
+-Student has to be able to upload ONLY ONE DOCUMENT***
+-One document per award
+-Document is optional, some awards don’t require
+-if document not required, disable ability to upload file
+-Can’t submit without doc if doc required
 
-How is year of study going to be verified? (Will the awards coordinator verify it manually?) (If the program checks it, -How is it going to check If it’s not integrating with bear tracks?)
+Coordinator:
+-Right now only one coordinator
+-Able to see everything
+-BUT SHOULD BE ABLE TO CREATE MULTIPLE COORDINATORS
+-For time frame of evaluation process, awards coordinator needs to have all data. 
 
--Who updates year of study each year?
+Persistence and functionality:
+-Need back-up for information but once application is deleted because they were not selected, they should not be saved
+-During application period, the student can change application, but once system is closed, they cannot access the system anymore***. SHOULD NOT BE ABLE TO SEE anything once application closes
+-Should be able to manually shut off access and reopen it
+-Can choose when to display which awards
+-Should be able to do group updates for awards (close a bunch of awards at once
 
-Are there any other requirements for awards? (GPA? How do we verify? Manually verified by coordinator?)
+At the end of awards period and judges and coordinator select recipients, IN PERSON MEETING to select recipient
+-judges make comments but can’t see other judges comments, awards coordinator can see everything
+-Everyone can only see their own comments except for coordinator who can see everything****
+-They immediately decide then and there who gets award
+-Keep applications after the fact to check, ANYTHING that went to the committee is saved
+-Judges don’t need to be able to see who the other judges are, but we don’t need to explicitly hide it
 
-Is this only for undergrads?
+Generally hundreds of applications per award (600ish), will go down after our system
 
-What information will we need from students? (SIN? Transcript? GPA?)
+When creating award, need fields (name, description, amount, open date, close date, document requirements) for coordinator (this is the thing we saw on the guy from FSjs screen, is coordinator view), we should add program as well, not year of study
+When create application, is initially closed, then activate manually
+-ability to bulk open any time
+-An award can be related to several programs
+-Judges added later
 
-When you log in, are you automatically given privileges? Or is there an awards coordinator log in, student log in, etc
-Is it only one awards coordinator?
+When awards come up when student logs in, list is filtered by program, year of study is based on credits completed, not necessarily correct on bear tracks. WILL BE MANUALLY VERIFIED BY COORDINATOR, we still want students to enter year of study
+NO RESTRICTION BASED ON YEAR OF PROGRAM****!!!!!!
 
-can the coordinator make more coordinators?
+Lot of incomplete applications because when they start it’ll get sent anyway
+Once deadline passes, incomplete applications deleted automatically.
+Only submitted applications get passed on
+Divide up work for judges when deadline closes
+Automatic and manual activation/deactivation, bulk manual activation/deactivation
+When creating award, enter open and close dates
 
-Are judges created a judge with an award in mind? Or are there general judge accounts and are assigned awards?
-What is the process you go through for judging so we can properly emulate it?
+Coordinator can delete awards
+-if already has applications, those pplications will be deleted too
+-only in march will they confirms that they have funds
 
-How does the meeting between the meeting between awards coordinator and adjudication committee go?
-make information of meeting members readily available
+Students who are rejected aren’t notified
+Students who are accepted are notified, (you have been nominated, student awards will verify 
+SO STUDENTS WILL ENTER UALBERTA EMAIL WHEN THEY SIGN UP
 
-How many people generally apply for an award?
+How log off?
+-timed log off
 
-What fields do they need for an award?
+Educator will only be able to click and view submitted application BUT WILL NOT BE ABLE TO DOWNLOAD
+Adjudicators and students have the same log in page (no separate adjudicator sign in), will delegate access based on role
 
-should they be able to create their own fields?
 
-can they create their own UI elements for each award because there’s so many things that could go into an award?
 
-Should a student be able to search for awards? Or should all awards the student can apply for just pop up on the page when they log in?
-
-Will a student who does not receive the award be notified of their rejection?
-
-something similar to beartracks?
-
-How does the awards coordinator activate award? (set a date and it activates automatically? Or manually activated?
-
-Can the awards coordinator delete awards?
-
-How many awards are usually available?
-
-What information goes on awards?
-
-What happens if a student enters a wrong year of study?
-
-How is this information verified?
-
-Does the awards coordinator have access to EVERYTHING in the system?
-
-if a student has the wrong year of study, can the awards coordinator change that?
-
-Security requirements
-timed sessions that log out after a certain time?
-
-what needs to be encrypted?
-
-what kind of sensitive information is involved in the awards process?
