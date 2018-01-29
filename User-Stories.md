@@ -1,5 +1,5 @@
-Coordinator user stories:
-1    As a coordinator, I want to add new awards.    
+Coordinator user stories:  
+1 As a coordinator, I want to add new awards.    
 1.1	As a coordinator, I want to be able to enter a new award’s name, description, amount, program requirements, additional requirements (in text format), open/close date, and document upload requirements (at most one per award).  [Double check this]  
 1.2	As a coordinator, I want awards that I finalize to persist indefinitely.     
 1.3	As a coordinator, I want to be able to cancel in the middle of adding an award and have nothing save.    
