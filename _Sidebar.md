@@ -13,3 +13,8 @@
 
 [UI]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/User-Interface
 [UI Navigation]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/UI-Navigation-Diagram
+
+* [User Stories][US]
+
+[US]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/User-Stories
+
