@@ -24,6 +24,7 @@ Coordinator user stories:
   * 4.3	As a coordinator, I want to be able to view all awards.     
   * 4.4	As a coordinator, I want to be able to view all applications for an award.    
   * 4.5	As a coordinator, I want to be able to view all adjudicator comments on an application.    
+  
 5	As a coordinator, I want to activate and deactivate awards.  
   * 5.1	As a coordinator, I want to select a group of awards and manually open them at once.  
   * 5.2	As a coordinator, I want to select a group of awards and set a date for them to open automatically.   
