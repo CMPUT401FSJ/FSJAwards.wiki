@@ -18,3 +18,7 @@
 
 [US]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/User-Stories
 
+* [Project Overview][po]  
+
+[po]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Project-Overview
+
