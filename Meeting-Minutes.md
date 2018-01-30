@@ -1,3 +1,5 @@
+[Home](https://github.com/CMPUT401FSJ/FSJAwards/wiki)  
+
 This is the landing page for the FSJ Awards System team meeting minutes.
 
 Meetings:  
