@@ -66,8 +66,8 @@ Student user stories:
 * 3.2: As a student, I want to be able to attach all my required documents as a single document if the application requires documents
 * 3.3: As a student, I don’t want to have the option to attach documents if the application does not require documents
 * 3.4: As a student, I want to be able to submit an application for an award after I am done with the application process
-4: As a student, I want to be able to cancel my application before the deadline of the award
-5: As a student, I want to be notified if I have received an award
+4: As a student, I want to be able to cancel my application before the deadline of the award <br>
+5: As a student, I want to be notified if I have received an award <br>
 	* 5.1: As a student, I don’t want to be notified if I did not receive an award
 
 
