@@ -2,6 +2,17 @@
 
 [home]: https://github.com/CMPUT401FSJ/FSJAwards/wiki  
 
+* [Project Overview][po]  
+    * [Project Description][pd]
+    * [Glossary][g]
+    * [Similar Products][sp]
+
+[po]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Project-Overview  
+[pd]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Project-Description  
+[g]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Glossary  
+[sp]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Similar-Products  
+
+
 * [Meeting Minutes][meeting minutes]  
     * [January 17, 2018][Jan 17]  
     * [January 24, 2018][Jan 24]  
@@ -21,14 +32,4 @@
 * [User Stories][US]
 
 [US]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/User-Stories
-
-* [Project Overview][po]  
-    * [Project Description][pd]
-    * [Glossary][g]
-    * [Similar Products][sp]
-
-[po]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Project-Overview  
-[pd]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Project-Description  
-[g]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Glossary  
-[sp]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Similar-Products  
 
