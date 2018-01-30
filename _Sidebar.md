@@ -19,6 +19,12 @@
 [US]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/User-Stories
 
 * [Project Overview][po]  
+    * [Project Description][pd]
+    * [Glossary][g]
+    * [Similar Products][sp]
 
-[po]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Project-Overview
+[po]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Project-Overview  
+[pd]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Project-Description  
+[g]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Glossary  
+[sp]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Similar-Products  
 
