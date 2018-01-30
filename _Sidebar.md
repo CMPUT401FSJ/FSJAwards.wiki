@@ -1,3 +1,7 @@
+[Home][home]  
+
+[home]: https://github.com/CMPUT401FSJ/FSJAwards/wiki  
+
 * [Meeting Minutes][meeting minutes]  
     * [January 17, 2018][Jan 17]  
     * [January 24, 2018][Jan 24]  
