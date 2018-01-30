@@ -1,6 +1,6 @@
 [Home](https://github.com/CMPUT401FSJ/FSJAwards/wiki)  
 
-Coordinator user stories:  
+### Coordinator user stories:  
 1 As a coordinator, I want to add new awards.    
   * 1.1	As a coordinator, I want to be able to enter a new award’s name, description, amount, program requirements, additional requirements (in text format), open/close date, and document upload requirements (at most one per award).  [Double check this]  
   * 1.2	As a coordinator, I want awards that I finalize to persist indefinitely.     
@@ -51,7 +51,7 @@ Coordinator user stories:
   * 7.3	As a coordinator, I want all applications to an award to be either preserved for a certain amount of time after the award has closed or exported to another format which I can personally preserve. [Double check this]  
 
 
-Student user stories:
+### Student user stories:
 
 1: As a Student, I want to be able to create an account
 * 1.1: As a student, I want to be able to create an account using enter my name, my student ID, and program
@@ -73,4 +73,16 @@ Student user stories:
 4: As a student, I want to be able to cancel my application before the deadline of the award
 
 5: As a student, I want to be notified if I have received an award
-* 5.1: As a student, I don’t want to be notified if I did not receive an award
+* 5.1: As a student, I don’t want to be notified if I did not receive an award  
+
+
+### Awards Committee user stories:  
+
+1: As an awards committee member, I want to be able to view awards assigned to me
+*  1.1: As an awards committee member, I want to be able to view a list of applications for a given award
+*  1.2: As an awards committee member, I want to be able to view a single application for a given award in detail, including any attached document  
+
+2: As an awards committee member, I want to be able to comment on an award application
+*  2.1: As an awards committee member, I want to be able to create a comment on an award application
+*  2.2: As an awards committee member, I want to be able to modify my comment on an award application
+*  2.3: As an awards committee member, I want to be able to delete my comment on an award application
