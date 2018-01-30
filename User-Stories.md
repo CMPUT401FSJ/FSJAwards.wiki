@@ -1,3 +1,5 @@
+[Home](https://github.com/CMPUT401FSJ/FSJAwards/wiki)  
+
 Coordinator user stories:  
 1 As a coordinator, I want to add new awards.    
   * 1.1	As a coordinator, I want to be able to enter a new award’s name, description, amount, program requirements, additional requirements (in text format), open/close date, and document upload requirements (at most one per award).  [Double check this]  
