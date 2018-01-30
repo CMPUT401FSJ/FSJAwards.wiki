@@ -25,9 +25,11 @@
 
 * [User Interface][UI]
     * [Navigation Diagram][UI Navigation]
+    * [Page Functionality][UI Functionality]
 
 [UI]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/User-Interface
 [UI Navigation]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/UI-Navigation-Diagram
+[UI Functionality]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Page-Functionality-Descriptions
 
 * [User Stories][US]
 
