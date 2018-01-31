@@ -1,7 +1,7 @@
 ### Student user stories  
 
 1: As a Student, I want to be able to create an account
-* 1.1: As a student, I want to be able to create an account using enter my name, my student ID, and program
+* 1.1: As a student, I want to be able to create an account using enter my name, my student ID, my email address and my program
 * 1.2: As a student, if I am a prospective student, I want to be able to enter two programs when making an account
 * 1.3: As a student, if I am a current student, I will only be able to enter one program
 * 1.4: As a student, I want to be able to update my year of study in my profile
