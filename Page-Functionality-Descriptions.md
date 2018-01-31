@@ -118,7 +118,7 @@ The Coordinator is immediately presented with two tabs, the Manage Awards Tab, a
   * Exact Functionality of this page is to be determined.
   * contains a button to return to Manage Users Tab
 
-## Student
+## Student Section
 The student is given three tabs: in-progress awards, available awards, submitted awards.
 
 ### Available Awards Tab
