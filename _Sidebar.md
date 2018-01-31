@@ -31,7 +31,15 @@
 [UI Navigation]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/UI-Navigation-Diagram
 [UI Functionality]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Page-Functionality-Descriptions
 
-* [User Stories][US]
+* [User Stories][US]  
+    * [Student Role[sr]  
+    * [Awards Coordinator Role][acr]  
+    * [Adjudication Committee Role][adcom]  
+    * [System Role][sysrole]  
 
-[US]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/User-Stories
+[US]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/User-Stories  
+[sr]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Student-Role  
+[acr]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Awards-Coordinator-Role  
+[adcom]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Adjudication-Committee-Role  
+[sysrole]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/System-Role  
 
