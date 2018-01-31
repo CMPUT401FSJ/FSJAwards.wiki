@@ -2,7 +2,7 @@
 
 
 NOTE:  
-* All headers contain a logout option
+* All headers contain a logout option (not including sub-windows)
 * All headers contain a link to allow for the user to edit their information
 
 ## Login Section:
@@ -54,8 +54,50 @@ NOTE:
         * a button to return to the Adjudicator Award Page.
 
 ## Coordinator Section
+The Coordinator is immediately presented with two tabs, the Manage Awards Tab, and the Manage Users Tab. By clicking on one or the other the Coordinator can easily switch between major responsibilities.
 
-### Coordinator Home Page
+### Manage Awards Tab
+  * The coordinator is presented with a list of all awards which are assigned types: Active, Inactive, or Awaiting Judgement.  
+  * This list has a drop down menu that allows for various filters (TBD)
+  * This lists elements contain the award's:
+    * name
+    * open/close dates
+    * status (Active, Inactive, Awaiting Judgement)
+    * A check box to select the award
+  * The page includes a button to create a new award (this will go to the Coordinator Award Page, with no fields filled in).
+  * A button to edit all selected awards.
+    * if more than one is selected the Multiple Awards Sub-Window is opened.
+      * This window allows for the mass activation, and deactivation of awards. 
+      * This also allows for the mass changing of Start/End dates of awards.
+      * Start Dates should be allowed to be set to none, so as to allow for only manual activation.
+    * If only one award is selected the Coordinator Award Page is opened to allow for detailed editing of the award.
+
+### Coordinator Award Page
+  * displays all information about a specific award:
+    * description of award
+    * amount earned if award is won
+    * requirements
+    * the sponsor
+    * if the award requires an attachment and what that is
+    * open/close dates
+  * buttons allow the coordinator to activate, deactivate the award right now or delete the award.
+  * a button allows an award to be saved for later, placing it in the Awards list, from the Manage Awards Tab
+  * Their is a list that shows all current applications to the award
+    * Shows name of the Student
+    * has a button to view the application in a sub window
+      * shows all information about the application and the attached documents can be viewed, but not downloaded.
+      * has a button to return to the award page
+    * every application has a check box on it
+    * A button "select Winners" awards the award to all selected applicants
+      * Notifies winners
+      * Sets the Award to innactive
+      * Removes adjudicators from the award
+      * Archives the applications 
+  * Their is a list that shows current adjudicators for the award
+  * a return button to move to the previous screen
+
+### Manage Users Tab
+  *
 
 
 
