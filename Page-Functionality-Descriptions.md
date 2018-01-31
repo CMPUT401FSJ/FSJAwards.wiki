@@ -124,8 +124,26 @@ The student is given three tabs: in-progress awards, available awards, submitted
 ### Available Awards Tab
   * Has a list of all awards that the student is eligible to apply for based on their profile
   * List contains:
-    *
- 
+    * name of the award
+    * The Open/Close date of the awards
+    * amount possible winning
+    * A button to see further details on an award (moves Student Award Page)
+
+### In Progress Awards Tab
+  * Has a list of all awards that the student has saved an application for but not submitted
+  * List contains:
+    * name of the award
+    * The Open/Close date of the awards
+    * amount possible winning
+    * A button to see further details on an award (moves Student Award Page)
+
+### Submitted Awards Tab
+  * Has a list of all awards that the student has submited
+  * List contains:
+    * name of the award
+    * The Open/Close date of the awards
+    * amount possible winning
+    * A button to see further details on an award (moves Student Award Page) 
 
 
 
