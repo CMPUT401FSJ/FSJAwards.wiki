@@ -144,6 +144,19 @@ The student is given three tabs: in-progress awards, available awards, submitted
     * The Open/Close date of the awards
     * amount possible winning
     * A button to see further details on an award (moves Student Award Page) 
+  * Has an option to "un-submit" an award and move it back to the in-prgress tab
+
+### Student Award Page
+  * shows all information about the award and provides fields for the Student to enter their application information
+  * The attachment section is only shown if the coordinator has allowed attachments
+  * Only 1 attachment is allowed via an import button
+  * If the Award is already submitted by the student, they may view this information but not edit it.
+  
+  * Click "return" sends the user back to the student home page and does not save information, if no information is added to the fields the award is not sent to the in-progress list.
+  * Click "save" sends this award to the in progress list and saves the information in the fields.
+  * Any closing of the browser without using the return button will do the same as the save button. 
+  * Submit button, sends this award to the submitted list.
+  * "Delete Application" button allows the application to be removed from the in-progress list. 
 
 
 
