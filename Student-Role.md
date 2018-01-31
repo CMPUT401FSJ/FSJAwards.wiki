@@ -18,6 +18,10 @@
 * 3.4: As a student, I want to be able to submit an application for an award after I am done with the application process
 
 4: As a student, I want to be able to cancel my application before the deadline of the award
+* As a student, I don't want the option to cancel my application if the deadline has passed
 
 5: As a student, I want to be notified if I have received an award
 * 5.1: As a student, I don’t want to be notified if I did not receive an award  
+
+6: As a student, I want to be able to log in to my account if I have previously created one
+* 6.1: As a student, I want to have a reasonable level of security for my log in credentials
