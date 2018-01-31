@@ -29,7 +29,7 @@ NOTE:
     * Field 2: to be used by prospective students
 
 
-## Adjudicator Section
+## Adjudicator Section:
 
 ### Adjudicator Home Page
   * Contains a list of all the Awards that have been assigned to this adjudicator.
@@ -53,7 +53,7 @@ NOTE:
         * An empty text field prompts the adjudicator for a new comment, a button beside this allows this comment to be saved to the list of comments. 
         * a button to return to the Adjudicator Award Page.
 
-## Coordinator Section
+## Coordinator Section:
 The Coordinator is immediately presented with two tabs, the Manage Awards Tab, and the Manage Users Tab. By clicking on one or the other the Coordinator can easily switch between major responsibilities.
 
 ### Manage Awards Tab
@@ -118,7 +118,7 @@ The Coordinator is immediately presented with two tabs, the Manage Awards Tab, a
   * Exact Functionality of this page is to be determined.
   * contains a button to return to Manage Users Tab
 
-## Student Section
+## Student Section:
 The student is given three tabs: in-progress awards, available awards, submitted awards.
 
 ### Available Awards Tab
