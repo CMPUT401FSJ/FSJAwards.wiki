@@ -97,7 +97,35 @@ The Coordinator is immediately presented with two tabs, the Manage Awards Tab, a
   * a return button to move to the previous screen
 
 ### Manage Users Tab
-  *
+  * Contains a list of all Users in the system
+  * This list can be filtered by Adjudicator or Student
+  * Every element of the list contains the name of the User and their user type as well as a button to view profile.
+  * View Profile buttons bring to the Coordinators view of the user (Student Profile Page or Adjudicator Profile Page)
+  * A button exists to create a new Adjudicator
+
+### Coordinator Adjudicator Profile Page
+  * Contains all information about an adjudicator (this information is blank on a new adjudicator and can be edited by the coordinator or adjudicator after they have access to their page):
+    * name
+    * e-mail
+    * (more ?)
+  * Shows two parallel lists, one of this adjudicators assigned awards and one of awards that can be assigned.
+  * Buttons exist to move awards between the two lists
+  * Adjudicators profiles can be deleted from a button here.
+  * "Return" button moves back to the Manage Users Tab.
+
+### Coordinator Student Profile Page
+  * This contains all information about a students profile (name, email, student id, year, program, more?)
+  * Exact Functionality of this page is to be determined.
+  * contains a button to return to Manage Users Tab
+
+## Student
+The student is given three tabs: in-progress awards, available awards, submitted awards.
+
+### Available Awards Tab
+  * Has a list of all awards that the student is eligible to apply for based on their profile
+  * List contains:
+    *
+ 
 
 
 
