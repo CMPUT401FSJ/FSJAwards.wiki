@@ -47,4 +47,3 @@
 7	As a coordinator, I want to select recipients of an award.  
   * 7.1	As a coordinator, I want recipients of an award to automatically be notified.  
   * 7.2	As a coordinator, I want students who applied for an award and were rejected not to be notified.  
-  * 7.3	As a coordinator, I want all applications to an award to be either preserved for a certain amount of time after the award has closed or exported to another format which I can personally preserve. [Double check this]  
