@@ -27,6 +27,9 @@ NOTE:
   * A drop down menu will display all available programs
     * Field 1: used by everyone
     * Field 2: to be used by prospective students
+  * 2 buttons
+    * Register (checks credentials and acts appropriatly)
+    * Cancel (returns to login screen with nothing changed)
 
 
 ## Adjudicator Section:
