@@ -60,7 +60,7 @@
 * 1.4: As a student, I want to be able to update my year of study in my profile
 
 2: As a Student, I want to be able to see all the awards I can apply to
-* 2.1: As a student, I want to only be able to see awards that are appropriate for my year of study
+* 2.1: As a student, I want to only be able to see awards that are appropriate for my program or future programs  
 * * 2.1.1: As a student, I want to be able to see awards if the deadline for the award has not passed
 * 2.2: As a student, I want to be able to see which awards I have applied to, which awards for which I have not yet completed my application, and which awards I have not yet applied to
 
