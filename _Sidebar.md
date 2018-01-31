@@ -32,7 +32,7 @@
 [UI Functionality]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Page-Functionality-Descriptions
 
 * [User Stories][US]  
-    * [Student Role[sr]  
+    * [Student Role][sr]  
     * [Awards Coordinator Role][acr]  
     * [Adjudication Committee Role][adcom]  
     * [System Role][sysrole]  
