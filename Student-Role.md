@@ -18,7 +18,7 @@
 * 3.4: As a student, I want to be able to submit an application for an award after I am done with the application process
 
 4: As a student, I want to be able to cancel my application before the deadline of the award
-* As a student, I don't want the option to cancel my application if the deadline has passed
+* 4.1: As a student, I don't want the option to cancel my application if the deadline has passed
 
 5: As a student, I want to be notified if I have received an award
 * 5.1: As a student, I don’t want to be notified if I did not receive an award  
