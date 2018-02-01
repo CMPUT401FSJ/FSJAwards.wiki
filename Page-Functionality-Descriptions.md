@@ -6,8 +6,8 @@ NOTE:
 * All headers contain a link to allow for the user to edit their information
 
 ## Login Section:
-
 ### Login Page:
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/LoginMockup.png)
   * The Login Page is where a user will land after following a link to this website or after they log out of their account.
   * The Page contains two text fields used for logging in:
     * email
@@ -17,6 +17,7 @@ NOTE:
     * Register: Sends the user to the "Register Page
 
 ### Register Page
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/RegisterMockup.png)
   * Contains text fields for registration of a new account:
     * First Name
     * Last Name
@@ -35,6 +36,7 @@ NOTE:
 ## Adjudicator Section:
 
 ### Adjudicator Home Page
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/AdjudicatorHome.png)
   * Contains a list of all the Awards that have been assigned to this adjudicator.
   * Every element of this list, contains the:
     * Name of the Award
@@ -42,6 +44,7 @@ NOTE:
     * Button to View the Awards Details (Brings user to the Adjudicator Award Page)
 
 ### Adjudicator Award Page
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/AdjudicatorAwardsPage.png)
   * Contains a "return" button, linking to Adjudicator Home Page.
   * Contains All the information about the award associated with the page.
   * Contains a list of applications for the given reward.
@@ -60,6 +63,7 @@ NOTE:
 The Coordinator is immediately presented with two tabs, the Manage Awards Tab, and the Manage Users Tab. By clicking on one or the other the Coordinator can easily switch between major responsibilities.
 
 ### Manage Awards Tab
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/ManageAwardsTab.png)
   * The coordinator is presented with a list of all awards which are assigned types: Active, Inactive, or Awaiting Judgement.  
   * This list has a drop down menu that allows for various filters (TBD)
   * This lists elements contain the award's:
@@ -76,6 +80,7 @@ The Coordinator is immediately presented with two tabs, the Manage Awards Tab, a
     * If only one award is selected the Coordinator Award Page is opened to allow for detailed editing of the award.
 
 ### Coordinator Award Page
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/Coordinator%20Awards%20Page.png)
   * displays all information about a specific award:
     * description of award
     * amount earned if award is won
@@ -100,6 +105,7 @@ The Coordinator is immediately presented with two tabs, the Manage Awards Tab, a
   * a return button to move to the previous screen
 
 ### Manage Users Tab
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/ManageUsersTab.png)
   * Contains a list of all Users in the system
   * This list can be filtered by Adjudicator or Student
   * Every element of the list contains the name of the User and their user type as well as a button to view profile.
@@ -107,6 +113,7 @@ The Coordinator is immediately presented with two tabs, the Manage Awards Tab, a
   * A button exists to create a new Adjudicator
 
 ### Coordinator Adjudicator Profile Page
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/CoordinatorAdjudicatorPage.png)
   * Contains all information about an adjudicator (this information is blank on a new adjudicator and can be edited by the coordinator or adjudicator after they have access to their page):
     * name
     * e-mail
@@ -117,12 +124,14 @@ The Coordinator is immediately presented with two tabs, the Manage Awards Tab, a
   * "Return" button moves back to the Manage Users Tab.
 
 ### Coordinator Student Profile Page
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/CoordinatorStudentPage.png)
   * This contains all information about a students profile (name, email, student id, year, program, more?)
   * Exact Functionality of this page is to be determined.
   * contains a button to return to Manage Users Tab
 
 ## Student Section:
-The student is given three tabs: in-progress awards, available awards, submitted awards.
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/StudentHome.png)
+  * The student is given three tabs: in-progress awards, available awards, submitted awards.
 
 ### Available Awards Tab
   * Has a list of all awards that the student is eligible to apply for based on their profile
@@ -150,6 +159,7 @@ The student is given three tabs: in-progress awards, available awards, submitted
   * Has an option to "un-submit" an award and move it back to the in-prgress tab
 
 ### Student Award Page
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/StudentAwardPage.png)
   * shows all information about the award and provides fields for the Student to enter their application information
   * The attachment section is only shown if the coordinator has allowed attachments
   * Only 1 attachment is allowed via an import button
