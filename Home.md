@@ -6,6 +6,8 @@ Welcome to the FSJ-Awards-system wiki!
 
 [User Interface](https://github.com/CMPUT401FSJ/FSJAwards/wiki/User-Interface)  
 
+[High Level Design](https://github.com/CMPUT401FSJ/FSJAwards/wiki/High-Level-Design)  
+
 [User Stories](https://github.com/CMPUT401FSJ/FSJAwards/wiki/User-Stories)  
 
 [Release Planning](https://github.com/CMPUT401FSJ/FSJAwards/wiki/Release-Planning)  
