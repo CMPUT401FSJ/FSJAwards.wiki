@@ -1,9 +1,11 @@
 Welcome to the FSJ-Awards-system wiki!
 
-[Project Overview](https://github.com/CMPUT401FSJ/FSJAwards/wiki/Project-Overview)  
+[Project Overview](https://github.com/CMPUT401FSJ/FSJAwards/wiki/Project-Overview)    
 
-[Meeting Minutes](https://github.com/CMPUT401FSJ/FSJAwards/wiki/Meeting-Minutes)
+[Meeting Minutes](https://github.com/CMPUT401FSJ/FSJAwards/wiki/Meeting-Minutes)  
 
 [User Interface](https://github.com/CMPUT401FSJ/FSJAwards/wiki/User-Interface)  
 
 [User Stories](https://github.com/CMPUT401FSJ/FSJAwards/wiki/User-Stories)  
+
+[Release Planning](https://github.com/CMPUT401FSJ/FSJAwards/wiki/Release-Planning)  
