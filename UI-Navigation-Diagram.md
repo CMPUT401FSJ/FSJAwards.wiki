@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UIFlowChart.png)
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/UIFlowChart.png)
