@@ -45,3 +45,7 @@
 [adcom]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Adjudication-Committee-Role  
 [sysrole]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/System-Role  
 
+* [Release Planning][rp]  
+
+[rp]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Release-Planning  
+
