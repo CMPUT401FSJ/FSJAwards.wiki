@@ -29,7 +29,8 @@ Wildcard 5
 * The meetings are properly documented.
   * There are no closed issues so far.
 
-Additional comments:
+**Additional comments:**
+
 * nice architecture, taking Django into account
 * consider having one single table
 * build in an "eligibility criteria" concept (using a composite pattern)
