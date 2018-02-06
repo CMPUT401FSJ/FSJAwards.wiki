@@ -53,4 +53,4 @@
 
 [rp]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Release-Planning  
 
-* [Grades][Grades]
+[Grades]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Grades  
