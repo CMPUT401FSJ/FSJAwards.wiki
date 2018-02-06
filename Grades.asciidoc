@@ -1,0 +1,30 @@
+# Sprint 1
+
+Requirements Specification 15
+
+UI Navigation 10
+
+High-Level Design 10
+
+Release Planning 15
+
+Project Overview 15
+
+Meetings and Demos 8
+
+Wildcard 5
+
+**TOTAL 78**
+
+
+* The description is clear and outlines the importance of the application.
+* The user stories are divided into detailed user stories, and cover most of the system's functionality.
+  * The user stories under System Role are actually details of other user stories.
+  * There is no user story that can filter the applications.
+* The storyboard is not easy to follow. I think that using mockups with arrows (labelled by the user story) would be easier to understand for clients and managers.  However, the transitions and screen elements are included in the document.
+* The component diagram depicts the typical Django application.  The interactions among components are described.
+* The class diagram does not match the component diagram.  For example, I couldn't see the controllers and templates.
+* The Gantt chart is hard to read.  The labels should have the user story.  Likewise, the issues should have more descriptive titles.
+  * The issues are assigned, and the organization seems reasonable.
+* The meetings are properly documented.
+  * There are no closed issues so far.
