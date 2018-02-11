@@ -9,12 +9,17 @@ NOTE:
 ### Login Page:
 ![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/LoginMockup.png)
   * The Login Page is where a user will land after following a link to this website or after they log out of their account.
-  * The Page contains two text fields used for logging in:
-    * email
-    * password
-  * The Page contains two buttons:
-    * Login: checks the text fields and logs the user in appropriately
-    * Register: Sends the user to the "Register Page
+  * The Page initially contains a text field for logging in:
+    * CCID
+  * The Page contains a single button:
+    * Continue: Checks the CCID against the database
+      * If the CCID is not recognised a error is displayed.
+      * If the CCID is recognised but the person has not logged in before. they are taken to a new page.
+      * If the CCID is recognized and the person has logged in before display a new text field "password, and the button changes to "Login"
+  * Login: Pressed to log in a user based on their ccid and password.
+    *error displayed if mismatched credentials.
+  * password: appears after the user presses the continue button. 
+  
 
 ### Register Page
 ![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/RegisterMockup.png)
