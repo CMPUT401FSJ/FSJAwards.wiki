@@ -21,21 +21,11 @@ NOTE:
   * password: appears after the user presses the continue button. 
   
 
-### Register Page
+### Account Activation Page (choose program/password)
 ![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/RegisterMockup.png)
-  * Contains text fields for registration of a new account:
-    * First Name
-    * Last Name
-    * Student ID
-    * E-mail
-    * year of study
-    * (more could be added)
-  * A drop down menu will display all available programs
-    * Field 1: used by everyone
-    * Field 2: to be used by prospective students
-  * 2 buttons
-    * Register (checks credentials and acts appropriatly)
-    * Cancel (returns to login screen with nothing changed)
+  * Contains a drop down menu to select the a program
+  * Contains two text-boxes. one is Password, the other asks the user to repeat that password for verification.
+  * Contains a single button to confirm the selection and move back to login.
 
 
 ## Adjudicator Section:
