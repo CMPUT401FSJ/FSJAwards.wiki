@@ -126,7 +126,7 @@ The Coordinator is immediately presented with four tabs, the Manage Awards Tab, 
   * contains a button to return to Manage Users Tab
 
 ### Manage Applications Tab
-![]()
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/ManageApplications.png)
   * Contains a List of all applications made in a list
   * The list contains the:
     * name of the award (which if clicked will bring the coordinator to the associated awards page)
@@ -139,15 +139,22 @@ The Coordinator is immediately presented with four tabs, the Manage Awards Tab, 
     * Delete Button (removes application from list)
 
 ### Manage Committees Tab
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/ManageCommittees.png)
   * Contains a list of all committees.
     *Contains, Name of Committee and Button to View an element
   * Contains a Button to create a new committee which brings the coordinator to the Committee page
 
-## Student Section:
-![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/StudentHome.png)
-  * The student is given three tabs: in-progress awards, available awards, submitted awards.
+### Manage Committees Tab
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/8-Committees.png)
+  * 2 pairs of lists that can have elements moved between the lists in each pair.
+    * Adjudicators pair: allows for the assignment of adjudicators to this committee
+    * Awards pair: allows for the assignment of awards to this committee
+  * has a button to Delete a Committtee
+  * has a button to create a new Adjudicator
 
-### Available Awards Tab
+## Student Section:
+### Student Home
+![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/StudentHome.png)
   * Has a list of all awards that the student is eligible to apply for based on their profile
   * List contains:
     * name of the award
