@@ -35,7 +35,6 @@ NOTE:
   * Contains a list of all the Awards that have been assigned to this adjudicator.
   * Every element of this list, contains the:
     * Name of the Award
-    * Date of committee meeting (?)
     * Button to View the Awards Details (Brings user to the Adjudicator Award Page)
 
 ### Adjudicator Award Page
@@ -53,9 +52,10 @@ NOTE:
         * The elements of this list should include a editable text field of the comment itself, an ability to delete the comment, or to save any changes to it. 
         * An empty text field prompts the adjudicator for a new comment, a button beside this allows this comment to be saved to the list of comments. 
         * a button to return to the Adjudicator Award Page.
+    * A number to indicate the rank that this applications was given by the adjudicator
 
 ## Coordinator Section:
-The Coordinator is immediately presented with two tabs, the Manage Awards Tab, and the Manage Users Tab. By clicking on one or the other the Coordinator can easily switch between major responsibilities.
+The Coordinator is immediately presented with four tabs, the Manage Awards Tab, Manage Users Tab, Manage Applications Tab, and Manage Committees tab. By clicking on a tab, the Coordinator can easily switch between major responsibilities.
 
 ### Manage Awards Tab
 ![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/ManageAwardsTab.png)
@@ -112,8 +112,9 @@ The Coordinator is immediately presented with two tabs, the Manage Awards Tab, a
   * Contains all information about an adjudicator (this information is blank on a new adjudicator and can be edited by the coordinator or adjudicator after they have access to their page):
     * name
     * e-mail
+    * Temporary Password
     * (more ?)
-  * Shows two parallel lists, one of this adjudicators assigned awards and one of awards that can be assigned.
+  * Shows two parallel lists, one of this adjudicators assigned Committees and one of Committeess that can be assigned.
   * Buttons exist to move awards between the two lists
   * Adjudicators profiles can be deleted from a button here.
   * "Return" button moves back to the Manage Users Tab.
@@ -123,6 +124,24 @@ The Coordinator is immediately presented with two tabs, the Manage Awards Tab, a
   * This contains all information about a students profile (name, email, student id, year, program, more?)
   * Exact Functionality of this page is to be determined.
   * contains a button to return to Manage Users Tab
+
+### Manage Applications Tab
+![]()
+  * Contains a List of all applications made in a list
+  * The list contains the:
+    * name of the award (which if clicked will bring the coordinator to the associated awards page)
+    * Student ID
+    * Student Name (which if clicked will bring the coordinator to the associated student page)
+    * Program
+    * GPA
+    * Unit
+    * Year of Study
+    * Delete Button (removes application from list)
+
+### Manage Committees Tab
+  * Contains a list of all committees.
+    *Contains, Name of Committee and Button to View an element
+  * Contains a Button to create a new committee which brings the coordinator to the Committee page
 
 ## Student Section:
 ![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/StudentHome.png)
@@ -134,24 +153,9 @@ The Coordinator is immediately presented with two tabs, the Manage Awards Tab, a
     * name of the award
     * The Open/Close date of the awards
     * amount possible winning
-    * A button to see further details on an award (moves Student Award Page)
-
-### In Progress Awards Tab
-  * Has a list of all awards that the student has saved an application for but not submitted
-  * List contains:
-    * name of the award
-    * The Open/Close date of the awards
-    * amount possible winning
-    * A button to see further details on an award (moves Student Award Page)
-
-### Submitted Awards Tab
-  * Has a list of all awards that the student has submited
-  * List contains:
-    * name of the award
-    * The Open/Close date of the awards
-    * amount possible winning
-    * A button to see further details on an award (moves Student Award Page) 
-  * Has an option to "un-submit" an award and move it back to the in-prgress tab
+    * Status of the award relative to the student, (Available, In-Progress, Submitted)
+    * A button to see further details on an award (moves to Student Award Page)
+  * Clicking on an element of the list will open a dialogue displaying a description of the award
 
 ### Student Award Page
 ![](https://raw.githubusercontent.com/CMPUT401FSJ/FSJAwards/master/doc/UserInterface/Mockups/StudentAwardPage.png)
