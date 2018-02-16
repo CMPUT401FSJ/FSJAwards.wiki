@@ -51,9 +51,9 @@
   * 8.1 As a coordinator, I want to select any number of awards and any number of adjudicators to add to a committee.    
   * 8.2 As a coordinator, I want to edit committees by adding or removing adjudicators and awards.  
   * 8.3 As a coordinator, I want to view all comments that the adjudicators add to applications for a given award.   
-o	8.3.1. As a coordinator, I want to be able to consolidate or print a list of all comments that adjudicators have added to an application.  
-•	8.4 As a coordinator, I want to view the overall ranks of the applications for an award, based on rankings given by adjudicators.   
-•	8.5 As a coordinator, I want to delete committees.  
+    * 8.3.1. As a coordinator, I want to be able to consolidate or print a list of all comments that adjudicators have added to an application.  
+  * 8.4 As a coordinator, I want to view the overall ranks of the applications for an award, based on rankings given by adjudicators.   
+  * 8.5 As a coordinator, I want to delete committees.  
   
 9: As a coordinator, I want to select recipients of an award.  
   * 9.1	As a coordinator, I want recipients of an award to automatically be notified.  
