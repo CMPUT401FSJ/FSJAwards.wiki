@@ -17,7 +17,8 @@
     * [January 17, 2018][Jan 17]  
     * [January 24, 2018][Jan 24]  
     * [January 26, 2018][Jan 26]  
-    * [January 31, 2018][Jan 31]  
+    * [January 31, 2018][Jan 31]
+    * [February 2, 2018][Feb 2]
     * [February 7, 2018][Feb 7]
     * [February 16, 2018][Feb 16]
 
@@ -26,6 +27,7 @@
 [Jan 24]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Meeting-Minutes-January-24,-2018  
 [Jan 26]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Meeting-Minutes-January-26,-2018  
 [Jan 31]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Meeting-Minutes-January-31,-2018  
+[Feb 2]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Feb-2-meeting-minutes
 [Feb 7]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Meeting-Minutes-February-7,-2018  
 [Feb 16]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Feb-16-Meeting-Minutes
 
