@@ -1,5 +1,5 @@
 Participants: 
-* Elani Stroulia
+* Eleni Stroulia
 * Diego Serrano Suarez
 * Shu-Jun Pierre Lin
 * Jacqueline Forest
