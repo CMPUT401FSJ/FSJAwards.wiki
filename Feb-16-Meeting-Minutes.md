@@ -1,3 +1,11 @@
+Participants: 
+* Elani Stroulia
+* Diego Serrano Suarez
+* Shu-Jun Pierre Lin
+* Jacqueline Forest
+* Dave Kotowicz
+* Jonah Cowan
+
 Jacqueline updated user stories
 Currently going through 402 feedback
 Diego and QA team commented on Gaant chart
