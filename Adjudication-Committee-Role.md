@@ -8,3 +8,4 @@
 *  2.1: As an awards committee member, I want to be able to create a comment on an award application
 *  2.2: As an awards committee member, I want to be able to modify my comment on an award application
 *  2.3: As an awards committee member, I want to be able to delete my comment on an award application
+*  2.4: As an awards committee member, I want to rank applications by selecting my top five  
