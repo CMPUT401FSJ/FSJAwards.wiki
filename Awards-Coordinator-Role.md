@@ -9,9 +9,9 @@
 2: As a coordinator, I want to access all information in the system.  
   * 2.1	As a coordinator, I want to be able to access all student profiles. 
   * 2.2	As a coordinator, I want to be able to access all adjudicator profiles.    
-    * 2.2.1	As a coordinator, I want to see which adjudicators are assigned to which committees.  
-  * 2.3	As a coordinator, I want to be able to view all awards.     
-  * 2.4	As a coordinator, I want to be able to view all applications for an award.    
+  * 2.3 As a coordinator, I want to view all committees.  
+  * 2.4	As a coordinator, I want to be able to view all awards.     
+  * 2.5	As a coordinator, I want to be able to view all applications for an award.    
   
 3: As a coordinator, I want to activate and deactivate awards.  
   * 3.1	As a coordinator, I want to select a group of awards and manually open them at once.  
