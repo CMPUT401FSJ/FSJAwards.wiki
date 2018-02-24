@@ -29,11 +29,12 @@
   * 4.3	As a coordinator, I want to edit an adjudicator’s profile.  
 
 5: As a coordinator, I want to create and delete students.  
-  * 5.1 As a coordinator, I want to import a CSV file with all relevant student information to create new student profiles, distinguished by their CCID.  
-  * 5.2 As a coordinator, I want to import a CSV file with student GPAs to add to their profiles.   
-  * 5.3 As a coordinator, I want to edit a student’s profile, including their year of study.  
-  * 5.4 As a coordinator, I want to change a student’s password or help them change it.   
-  * 5.5 As a coordinator, I want to delete student profiles.    
+  * 5.1 As a coordinator, I want to create students. 
+  * 5.2 As a coordinator, I want to import a CSV file with all relevant student information to create new student profiles, distinguished by their CCID.     
+  * 5.3 As a coordinator, I want to import a CSV file with student GPAs to add to their profiles.   
+  * 5.4 As a coordinator, I want to edit a student’s profile, including their year of study.  
+  * 5.5 As a coordinator, I want to change a student’s password or help them change it.   
+  * 5.6 As a coordinator, I want to delete student profiles.    
 
 6:  As a coordinator, I want to create committees.  
   * 6.1 As a coordinator, I want to select any number of awards and any number of adjudicators to add to a committee.    
