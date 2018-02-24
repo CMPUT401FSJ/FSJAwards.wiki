@@ -20,7 +20,7 @@
   * 3.4	As a coordinator, I want to select a group of awards and set a date for them to close automatically.  
   * 3.5	As a coordinator, I want applications to be enabled for all open awards.  
   * 3.6	As a coordinator, I want applications to be disabled for all closed awards.  
-  * 3.7	As a coordinator, I want to deactivate, edit and reactivate awards.  
+  * 3.7	As a coordinator, I want to edit closed awards. 
   * 3.8	As a coordinator, I want to be able to view all groups of awards, including groups for which I have set an automatic open or close. 
   
 4: As a coordinator, I want to create and delete adjudicators.  
