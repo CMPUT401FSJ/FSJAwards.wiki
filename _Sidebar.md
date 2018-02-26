@@ -41,6 +41,7 @@
 
 * [High Level Design][hld]  
     * [UML Class][cl]  
+
 [hld]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/High-Level-Design  
 [cl]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/UML-Class-Diagrams  
 
