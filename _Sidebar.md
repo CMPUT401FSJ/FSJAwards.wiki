@@ -40,8 +40,9 @@
 [UI Functionality]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Page-Functionality-Descriptions  
 
 * [High Level Design][hld]  
-
+    * [UML Class][cl]  
 [hld]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/High-Level-Design  
+[cl]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/UML-Class-Diagrams  
 
 * [User Stories][US]  
     * [Student Role][sr]  
