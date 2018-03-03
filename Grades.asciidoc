@@ -1,3 +1,35 @@
+# Sprint 2
+ 
+Requirements Specification 4
+
+UI Navigation 17
+
+Detailed Design 19
+
+Codebase 25
+
+Tests 0
+
+Meetings and Demos 10
+
+Wildcard 5
+
+**TOTAL 80**
+  
+* Some missing requirements from the previous sprint were added, such as importing data from a CSV file.
+  * There are user stories with vague requirements, for example: “...for some period of time”, “a reasonable level of security”
+* Student 3.3 is not clear.  Do you mean you will merge the documents automatically, or that the user has to submit only one document.
+* The UI mockups does not define which filters can be applied.
+* The UI mockups does not specify in detail the content of some views.  Parts are being replaced by big labeled rectangles.
+* The forms must be associated in someway with other classes in the system, for example with some views, but the diagram does not depict those relationships.
+* The application consider form validations, and already implements some basic functionalities.
+* The organization of the code can be improved.  The models, forms and views are all in the same subfolder.
+* There are encoding inconsistencies for new line characters that make the files hard to read (for example, models_coordinator.py is all in one line).
+* There are no automated tests implemented for the project.
+* The naming convention of issues was improved by including the title, and they have been closed as expected.
+There was a significant progress since the last TA meeting.  In the future, the team should be more proactive.
+
+
 # Sprint 1
 
 Requirements Specification 15
