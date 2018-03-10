@@ -8,4 +8,5 @@ Meetings:
 [January 26, 2018](https://github.com/CMPUT401FSJ/FSJAwards/wiki/Meeting-Minutes-January-26,-2018)  
 [January 31, 2018](https://github.com/CMPUT401FSJ/FSJAwards/wiki/Meeting-Minutes-January-31,-2018)  
 [February 7, 2018](https://github.com/CMPUT401FSJ/FSJAwards/wiki/Meeting-Minutes-February-7,-2018)  
+[February 16, 2018](https://github.com/CMPUT401FSJ/FSJAwards/wiki/Feb-16-Meeting-Minutes)  
 [March 9, 2018](https://github.com/CMPUT401FSJ/FSJAwards/wiki/Meeting-Minutes-March-9,-2018)
