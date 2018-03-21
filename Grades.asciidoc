@@ -1,3 +1,34 @@
+# Sprint 3
+ 
+Requirements Specification 3
+
+UI Navigation 0
+
+Detailed Design 10
+
+Codebase 30
+
+Tests 17
+
+Meetings and Demos 10
+
+Wildcard 15
+
+**TOTAL 85**
+ 
+ 
+* Some comments made in the previous sprint regarding vague specifications are still present (e.g. “...for some period of time”, “a reasonable level of security”).
+* The UI mockups did not change to incorporate the suggestions from the previous sprint.
+* The architectural diagrams are clear and informative, but still the forms_*.py are not represented in the diagrams.
+* The organization of the code improved by splitting models into separate files, but still the folder structure can be improved.
+* The encoding inconsistencies were fixed and now the code is easier to read.
+* Most of the code has comments, but some of the files don’t have comments yet (e.g. filters.py, models_program.py).
+* The unit tests have been added, which cover most of the basic functionality.  Edge cases are not tested thoroughly.
+* The performance of the team has improved considerably.
+* The issue tracker and meeting minutes are being updated constantly.
+* Although the aesthetics of the application can be improved, the application seems functional and does not crash with invalid inputs.
+* The commit count of Jonah was considerably lower than the rest of the team.
+
 # Sprint 2
  
 Requirements Specification 4
