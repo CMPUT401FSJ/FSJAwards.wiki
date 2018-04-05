@@ -64,8 +64,12 @@
 [rp]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Release-Planning  
 
 * [Client Documentation][cd]
+    * [Installation/Deployment Instructions][instructions]
+    * [User Manual][manual]
 
 [cd]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Client-Documentation
+[instructions]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Installation-and-Deployment-Information
+[manual]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/User-Manual
 
 * [Grades][gr]  
 
