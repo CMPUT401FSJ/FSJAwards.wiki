@@ -32,6 +32,7 @@
 [Feb 7]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Meeting-Minutes-February-7,-2018  
 [Feb 16]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Feb-16-Meeting-Minutes
 [Mar 9]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Meeting-Minutes-March-9,-2018
+[Apr 3]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/April-3,-2018
 
 * [User Interface][UI]
     * [Navigation Diagram][UI Navigation]
