@@ -1,0 +1,5 @@
+[Home](https://github.com/CMPUT401FSJ/FSJAwards/wiki) 
+
+This page contains links to useful documentation for the clients
+
+[Deployment/Installation Information](https://github.com/CMPUT401FSJ/FSJAwards/wiki/Installation-Deployment-Information)
