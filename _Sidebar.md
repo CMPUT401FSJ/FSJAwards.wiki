@@ -63,6 +63,10 @@
 
 [rp]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Release-Planning  
 
+* [Client Documentation][cd]
+
+[cd]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Client-Documentation
+
 * [Grades][gr]  
 
 [gr]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Grades  
