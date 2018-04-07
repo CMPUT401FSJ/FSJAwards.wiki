@@ -73,6 +73,10 @@
 [instructions]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Installation-and-Deployment-Information
 [manual]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/User-Manual
 
+* [Presentation][pr]
+
+[pr]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Presentation
+
 * [Grades][gr]  
 
 [gr]: https://github.com/CMPUT401FSJ/FSJAwards/wiki/Grades  
