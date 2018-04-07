@@ -13,3 +13,5 @@ Welcome to the FSJ-Awards-system wiki!
 [Release Planning](https://github.com/CMPUT401FSJ/FSJAwards/wiki/Release-Planning)  
 
 [Client Documentation](https://github.com/CMPUT401FSJ/FSJAwards/wiki/Client-Documentation)
+
+[Presentation](https://github.com/CMPUT401FSJ/FSJAwards/wiki/Presentation)
