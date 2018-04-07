@@ -1,1 +1,1 @@
-[User Manual](https://youtu.be/4lP52zBGmqE)
+[Screencast Video](https://youtu.be/4lP52zBGmqE)
