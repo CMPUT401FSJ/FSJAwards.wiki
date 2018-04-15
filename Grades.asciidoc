@@ -1,3 +1,35 @@
+# Sprint 4
+ 
+Requirements Specification 5
+
+Mockups & Storyboard 5
+
+Documentation & Deployment 8
+
+Codebase 27
+
+Tests 20
+
+Meetings and Demos 10
+
+Wildcard 15
+
+TOTAL 90
+ 
+ 
+* The comments from previous sprints, regarding use case specifications, have been addressed adequately.
+* UI mockups include screenshots and descriptions, improving the previous state of this document.
+* The deployment instructions could contain more detailed descriptions about setting up the environment, for example, specifying how to make the application available remotely.
+* I would have been desirable to include screenshots in the user manual.
+* The organization of the code improved, by grouping models in the same folder.  
+  * It would have been better if the forms and views are in their own folder.
+* Some models and forms don’t have good documentation.
+* In-code documentation does not follow standards to auto-generate project documentation.
+* Selenium tests were not included.
+* The application runs correctly, and no bugs were detected during my tests.
+* One validation error: end date can be before the start date.
+
+
 # Sprint 3
  
 Requirements Specification 3
