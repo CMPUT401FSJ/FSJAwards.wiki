@@ -14,7 +14,7 @@ Meetings and Demos 10
 
 Wildcard 15
 
-TOTAL 90
+**TOTAL 90**
  
  
 * The comments from previous sprints, regarding use case specifications, have been addressed adequately.
