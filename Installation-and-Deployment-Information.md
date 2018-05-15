@@ -27,7 +27,7 @@ or for Python 2.7 with <br>
 `pip install django-widget-tweaks`
 
 #### Step 5) Install xlwt
-Install Widget Tweaks for Python3 with <br>
+Install xlwt for Python3 with <br>
 `pip3 install xlwt` <br>
 or for Python 2.7 with <br>
 `pip install xlwt`
