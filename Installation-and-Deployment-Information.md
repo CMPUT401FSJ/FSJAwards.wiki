@@ -26,7 +26,13 @@ Install Widget Tweaks for Python3 with <br>
 or for Python 2.7 with <br>
 `pip install django-widget-tweaks`
 
-#### Step 5) Setup Do Not Reply Email
+#### Step 5) Install xlwt  
+Install Widget Tweaks for Python3 with <br>  
+`pip3 install xlwt` <br>   
+or for Python 2.7 with <br>  
+`pip install xlwt`  
+  
+#### Step 6) Setup Do Not Reply Email
 Located in FSJ_django20_project/FSJ_django20project/ <br>
 Navigate to the bottom of settings.py <br>
 Enter a gmail account into EMAIL_HOST_USER and the emails password into EMAIL_HOST_PASSWORD <br>
